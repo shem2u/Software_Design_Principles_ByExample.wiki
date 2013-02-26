@@ -54,7 +54,50 @@ Too Many Requests Scenario:
 The design for these new requirements wasn't significantly different from the intial design.  The [JobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_1/JobProcessor.cs) object was altered to use the new validation rules and return an error if the requested day was booked.
 
 ## Even Newer Requirements
+The updated software has been successfully deployed and met the immediate need.  However, it introduced a new issue.  In rare occasions the requested job is urgently needed and should take priority over any existing requests.  After discussing it with the Engineering and Administration staff it is decided that all emergency requests should be accepted and the Engineering staff will decide how to prioritize and execute the requests.  They will be responsible for moving non-emergency requests to later dates to accommodate emergencies.  To make this easier on the staff, all new jobs will be scheduled no earlier than 3 days in the future. The staff will attempt to complete work ahead of schedule if possible and will contact Building Administrators if their request can be met sooner.
+
+
+Non-Emergency Success Scenario:
+> Given a Building Administrator with rights to request jobs
+
+> And no more than 3 jobs currently scheduled for the requested day
+
+> And the requested day at least 3 days in the future
+
+> When the Administrator submits the job request
+
+> Then the System should accept the request
+
+> And Schedule the work to be started on the requested day
+
+Non-Emergency Date is too soon Scenario:
+> Given a Building Administrator with rights to request jobs
+
+> And no more than 3 jobs currently scheduled for the requested day
+
+> And the requested day less than 3 days in the future
+
+> When the Administrator submits the job request
+
+> Then the System should reject the request
+
+
+Emergency Request Scenario:
+> Given a Building Administrator with rights to request jobs
+
+> And an emergency request
+
+> When the Administrator submits the job request
+
+> Then the System should accept the request
+
+> And schedule the job on the requested date
+
+> And send an text message to the Engineer staff including how many jobs are scheduled
+
 ### The Software Design
+The software team didn't want to clutter up a single object with the responsibility for both emergency and regular job requests so the decision was made to update the validation in the [JobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/JobProcessor.cs) to meet the new earliest allowable date and then to create a child object to handle the emergency behaviors.  The [UberJobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/UberJobProcessor.cs) was created to handle emergency scenarios while defering regular behaviors to the base class.
+
 ## Single Responsibility
 ### The harm
 ### A solution
