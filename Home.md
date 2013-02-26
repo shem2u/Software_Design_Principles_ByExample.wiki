@@ -10,4 +10,4 @@ For people looking to be introduced to the principles or to see the full prespec
 If you already are familiar with these principles and simply wish to have a quick refresher on a specific principle, you may jump directly to that principle's main narrative using the links below.
 
 ## Software Design Principles
-TBD
+* [Single Responsibility](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Single-Responsibility)
