@@ -1,3 +1,3 @@
-# A Beginning
+## A Beginning
 A moderately sized school district with 18 physical locations decided to convert their facilities management from in-house to outsourced.  The then-director of facilities took the opportunity to form a company and bid on the initial contract.  He won the contract and his fledgling company wanted to streamline the process of managing incoming requests for service and scheduling work to be done.  The District's buildings all possessed high-speed wireless access and a high-speed private network.  Fantastic Facilities was allowed to place a server in the District's data center.  The initial goal of the software was to accept requests from administrators and allow FF's management to manage the work scheduled by administrators with their regular maintenance activities.
 
