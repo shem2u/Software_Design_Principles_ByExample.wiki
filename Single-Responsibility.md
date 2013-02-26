@@ -4,5 +4,8 @@ This section of the narrative will focus on the JobProcessor object and how it's
 ### The Software Design
 ## New Requirements
 ### The Software Design
-## Maturing the Solution
+## Even Newer Requirements
 ### The Software Design
+## Single Responsibility
+### The harm
+### A solution
