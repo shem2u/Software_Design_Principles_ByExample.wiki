@@ -1,3 +1,3 @@
-Welcome to the Software_Design_Principles_ByExample wiki!
+Welcome to the Software_Design_Principles_ByExample wiki!  This code was created to provide examples of how to identify violations of the several important Software Design Principles within a realistic context.
 
-Please be patient - more to follow . . . 
+The context for these examples exists around the birth and growth of a company called Fantastic Facilities.
