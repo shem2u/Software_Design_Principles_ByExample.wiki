@@ -51,6 +51,8 @@ Too Many Requests Scenario:
 > Then the System should reject the request
 
 ### The Software Design
+The design for these new requirements wasn't significantly different from the intial design.  The [JobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_1/JobProcessor.cs) object was altered to use the new validation rules and return an error if the requested day was booked.
+
 ## Even Newer Requirements
 ### The Software Design
 ## Single Responsibility
