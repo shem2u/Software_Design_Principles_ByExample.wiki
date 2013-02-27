@@ -103,7 +103,12 @@ The Principle from Robert Martin's original [article](http://www.objectmentor.co
 > THERE SHOULD NEVER BE MORE THAN ONE REASON FOR A
 CLASS TO CHANGE
 
-If you want another explaination of the principle, [Los Technies](http://lostechies.com//) created an [ebook (pdf)](http://lostechies.com/wp-content/uploads/2011/03/pablos_solid_ebook.pdf) that covers all the SOLID Principles.
+If you want another explaination of the principle, [Los Techies](http://lostechies.com//) created an [ebook (pdf)](http://lostechies.com/wp-content/uploads/2011/03/pablos_solid_ebook.pdf) that covers all the SOLID Principles.
 
 ### The harm
+If you haven't guessed by now, the all versions of the JobProcessor are violating the Single Responsibility Principle (SRP).  If that wasn't clear in the original implementation our changes should've tipped us off to the situation:
+1. The first change required altered the class for validation purposes.
+2. The second set of requirements required the class to change again for validation, but also for flow control (emergency vs. regular) and scheduling (emergency and regular).
+
+Although we put the flow control and emergency behavior in the [UberJobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/UberJobProcessor.cs), it also contains the regular request behaviors and therefore all of the responsibilities.  This may seem contradictory to the code - [UberJobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/UberJobProcessor.cs) defers to the [base](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/JobProcessor.cs) class for the regular behavior.  While this is true from a design and class perspective it isn't the case for the object (runtime).  [UberJobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/UberJobProcessor.cs) Is A [JobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/JobProcessor.cs) - when the object is instantiated, it will contain the code from both classes.  This is an often missed circumstance of object inheritance - ironically since it is the point of an inheritance (ISA) relationship.
 ### A solution
