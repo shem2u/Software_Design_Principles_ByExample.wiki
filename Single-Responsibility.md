@@ -99,5 +99,10 @@ Emergency Request Scenario:
 The software team didn't want to clutter up a single object with the responsibility for both emergency and regular job requests so the decision was made to update the validation in the [JobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/JobProcessor.cs) to meet the new earliest allowable date and then to create a child object to handle the emergency behaviors.  The [UberJobProcessor](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/Feature_Change_2/UberJobProcessor.cs) was created to handle emergency scenarios while defering regular behaviors to the base class.
 
 ## Single Responsibility
+The Principle from Robert Martin's original [article](http://www.objectmentor.com/resources/articles/srp.pdf):
+> THERE SHOULD NEVER BE MORE THAN ONE REASON FOR A
+CLASS TO CHANGE
+If you want another explaination of the principle, [Los Technies](http://lostechies.com//) created an [ebook (pdf)](http://lostechies.com/wp-content/uploads/2011/03/pablos_solid_ebook.pdf) that covers all the SOLID Principles.
+
 ### The harm
 ### A solution
