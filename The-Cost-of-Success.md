@@ -1,0 +1,1 @@
+With the new emergency requests in place, Fantastic Facilities experiences a period of relative success.
