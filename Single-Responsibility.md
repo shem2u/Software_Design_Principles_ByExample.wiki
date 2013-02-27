@@ -102,6 +102,7 @@ The software team didn't want to clutter up a single object with the responsibil
 The Principle from Robert Martin's original [article](http://www.objectmentor.com/resources/articles/srp.pdf):
 > THERE SHOULD NEVER BE MORE THAN ONE REASON FOR A
 CLASS TO CHANGE
+
 If you want another explaination of the principle, [Los Technies](http://lostechies.com//) created an [ebook (pdf)](http://lostechies.com/wp-content/uploads/2011/03/pablos_solid_ebook.pdf) that covers all the SOLID Principles.
 
 ### The harm
