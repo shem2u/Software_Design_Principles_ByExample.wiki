@@ -124,3 +124,6 @@ We have one shared responsibility - flow (validation followed by rejection or sc
 If we have to change how emergency requests are scheduled we have only one class to alter and we don't need to worry about affecting emergency request validation or any of the regular request behavior.  Not only can programmers working with this code focus on a single task, they can do so safely.
 
 Is this code perfect - no.  In fact, there are other Software Design Principles being violated, but for now it is good enough.
+
+***
+Let's see where [Fantastic Facilities](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Fantastic-Facilities) goes next.
