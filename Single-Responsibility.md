@@ -107,6 +107,7 @@ If you want another explaination of the principle, [Los Techies](http://lostechi
 
 ### The harm
 If you haven't guessed by now, the all versions of the JobProcessor are violating the Single Responsibility Principle (SRP).  If that wasn't clear in the original implementation our changes should've tipped us off to the situation:
+
 1. The first change required us to alter the class for validation purposes.
 2. The second set of requirements required the class to change again for validation, but also for flow control (emergency vs. regular) and scheduling (emergency and regular).
 
