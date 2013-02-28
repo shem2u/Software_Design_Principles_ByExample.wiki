@@ -117,7 +117,7 @@ So, is this bad?  In 1972 David Parnas advocated for the decomposition of softwa
 
 With our current base/child class design if we get a new validation requirement we will have to change one or both of our classes.  When we do this, we'll want to regression test all the behaviors (flow and scheduling) of the altered class(es) to make certain we didn't break anything - that's wasteful.  If all of our software exhibits this behavior we can end up wasting a lot of time and money over the (hopefully long) life of the software.  
 
-As hinted above, we have also misused inheritance in our design.  An ISA relationship . . . TBD
+As hinted above, we have also misused inheritance in our design.  An ISA relationship is intended to satisfy the case where several objects shared a core abstraction (behavior, internal schema, etc.).  One problem with our design is that we only had two objects (emergency and regular if we had built them that way).  TBD . . . 
 
 Again, is this a Bad Thing?
 
