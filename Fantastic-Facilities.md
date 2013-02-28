@@ -2,4 +2,4 @@ This is the primary narrative for the examples.  It will follow the company thro
 
 ### [A Beginning](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/A-Beginning) (Single Responsibility)
 
-### [The Cost of Success](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/The-Cost-of-Success) (Open/Closed)
+### [Growth and Stability](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/The-Cost-of-Success) (Open/Closed)
