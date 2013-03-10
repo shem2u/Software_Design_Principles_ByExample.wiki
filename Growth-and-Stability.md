@@ -2,4 +2,6 @@
 ***
 The addition of the Emergency Requests, along with other changes to the software, have done enough to allow Fantastic Facilities to spend several months without any further changes.  The 
 District is happy with the work the company is doing and Management is really starting to understand how to get the most profit out the business.  The original contract was strictly for maintenance and repairs, but the School Administrators quickly begin to see a problem emerge.  When the repair and maintenance was internal, Administrators could have the District's maintenance workers perform the smaller building projects - adding a closet, building a stage, etc.  With the new model, Administrators would be forced to put those jobs up for bid - a slow and inefficient process for such small work.  The District negotiates with Fantastic Facilities to have a set of standard rates for several of the most common jobs.
+
+The system needed to be modified to accommodate this new type of job.  It was originally proposed that these types of jobs be given a new interface and treated as separately, but the Administrators complained they didn't wish to have to learn new behaviors.
  [Open/Closed](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Open-Closed)
