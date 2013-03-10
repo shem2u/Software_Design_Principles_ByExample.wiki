@@ -1,5 +1,5 @@
 [Fantastic Facilities Main Narrative](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Fantastic-Facilities)
 ***
-With the new emergency requests in place, Fantastic Facilities experiences a period of relative success.
-
-tbd . . . [Open/Closed](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Open-Closed)
+The addition of the Emergency Requests, along with other changes to the software, have done enough to allow Fantastic Facilities to spend several months without any further changes.  The 
+District is happy with the work the company is doing and Management is really starting to understand how to get the most profit out the business.  The original contract was strictly for maintenance and repairs, but the School Administrators quickly begin to see a problem emerge.  When the repair and maintenance was internal, Administrators could have the District's maintenance workers perform the smaller building projects - adding a closet, building a stage, etc.  With the new model, Administrators would be forced to put those jobs up for bid - a slow and inefficient process for such small work.  The District negotiates with Fantastic Facilities to have a set of standard rates for several of the most common jobs.
+ [Open/Closed](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Open-Closed)
