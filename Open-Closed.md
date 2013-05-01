@@ -3,6 +3,6 @@ This section of the narrative will continue to focus on the JobProcessor object 
 
 ## Not all jobs are the same
 
-TBD
+The System needs to be altered to handle a new type of Job Request - small projects.  Fantastic Facilities and the School District have agreed to a set of standard rates for different types of tasks that need to be performed on these small projects.  Most of the requests will be familiar to the FF staff - added a small closet, buiding
 ***
 Let's see where [Fantastic Facilities](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Fantastic-Facilities) goes next.
