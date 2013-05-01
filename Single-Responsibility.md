@@ -25,7 +25,7 @@ Initial Scenario:
 > And schedule an engineer to begin the job on the first available date
 
 ### The Software Design
-The design was simple - a single [object](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/An_Initial_Design/JobProcessor.cs) with an algorithm to validate the request and saved the request as a scheduled job in the jobs database.
+The design was simple - a single [object](https://github.com/shem2u/Software_Design_Principles_ByExample/blob/master/src/Software_Design_Examples/Single_Responsibility/An_Initial_Design/JobProcessor.cs) with an algorithm to validate the request and save it as a scheduled job in the jobs database.
 
 ## New Requirements
 The system was deployed and functioned as designed but an issue was discovered - the Engineering Team could only accommodate an average of 4 jobs a day.  The system had no constraints on the number of jobs that could be scheduled for a given day.  Most of the time - and for the first several weeks of the system's life - this did not present an issue, but eventually several days were overbooked and the team had to work extra hours to accommodate the requests.  It was requested that the system be altered to limit the number of jobs per day to 4.
