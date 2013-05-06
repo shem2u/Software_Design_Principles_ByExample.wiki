@@ -4,5 +4,11 @@ This section of the narrative will continue to focus on the JobProcessor object 
 ## Not all jobs are the same
 
 The System needs to be altered to handle a new type of Job Request - small projects.  Fantastic Facilities and the School District have agreed to a set of standard rates for different types of tasks that need to be performed on these small projects.  It is assumed most of the requests will be familiar to the FF staff - added a small closet, building small structures, minor landscaping improvements, and similar projects.
+
+> First Implementation should tie the UI presentation to a single Job Request Command and the underlying Job Processor
+
+***
+
+> Discuss the Dependency Inversion Principle (link to Uncle Bob article) then look at alternative approach that separates the commands and follows DI.  (think - UI has URLs for the commands but what they are/do is abstracted and bound inside a well understood abstraction driven from the UI perspective)
 ***
 Let's see where [Fantastic Facilities](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Fantastic-Facilities) goes next.
