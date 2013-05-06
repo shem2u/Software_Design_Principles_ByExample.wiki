@@ -11,4 +11,5 @@ If you already are familiar with these principles and simply wish to have a quic
 
 ## Software Design Principles
 * [Single Responsibility](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Single-Responsibility)
+* [Dependency Inversion] (https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Dependency-Inversion)
 * [Open/Closed](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Open-Closed)
