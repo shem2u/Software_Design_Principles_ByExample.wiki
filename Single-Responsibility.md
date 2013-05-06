@@ -1,5 +1,5 @@
 This is the first component developed for [Fantastic Facilities](https://github.com/shem2u/Software_Design_Principles_ByExample/wiki/Fantastic-Facilities).
-This section of the narrative will focus on the JobProcessor object and how it's violation of the Single Responsibility Principle affected the software's ability to grow and change as requirements are better understood.
+This section of the narrative will focus on the JobProcessor object and how it's violation of the [Single Responsibility Principle](http://www.objectmentor.com/resources/articles/srp.pdf) affected the software's ability to grow and change as requirements are better understood.
 
 ## Initial Design Goals
 This object is intended to support a job scheduling feature of the larger facilities management suite.  The intent is to allow building administrators to request jobs to be performed via the tool.  It should validate the job can be performed and then schedule the work with an available engineer.  All of the buildings are connected via high speed, reliable connections so this code will be running on a server in the School District's data center.
