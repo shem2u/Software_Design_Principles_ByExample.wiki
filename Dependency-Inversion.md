@@ -58,7 +58,11 @@ The team reviewed these requirements and produced a few refinements:
 
 Next the team created some mockups (using [Balsamiq](http://www.balsamiq.com/)) of the the UI to confirm their design:
 
+![Step1 UI Design](https://raw.github.com/wiki/shem2u/Software_Design_Principles_ByExample/images/initial_ui/step1.jpg)
 
+![Step 2 UI Design](https://raw.github.com/wiki/shem2u/Software_Design_Principles_ByExample/images/initial_ui/step2.jpg)
+
+![Step 3 UI Design](https://raw.github.com/wiki/shem2u/Software_Design_Principles_ByExample/images/initial_ui/step3.jpg)
 
 > First Implementation should tie the UI presentation to a single Job Request Command and the underlying Job Processor.  Demonstrate how this complicates the UI further and further with each change.  Start with same UI, then diverge as requirements/needs diverge.
 
