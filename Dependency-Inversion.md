@@ -43,6 +43,7 @@ Failure
 
 >And a "Request new Project Type" email link should be visible
 
+## The Software Design
 The team reviewed these requirements and produced the following design:
 
 
