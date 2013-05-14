@@ -43,7 +43,7 @@ Failure
 
 >And a "Request new Project Type" email link should be visible
 
-
+The team reviewed these requirements and produced the following design:
 
 
 > First Implementation should tie the UI presentation to a single Job Request Command and the underlying Job Processor.  Demonstrate how this complicates the UI further and further with each change.  Start with same UI, then diverge as requirements/needs diverge.
