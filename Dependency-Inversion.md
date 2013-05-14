@@ -5,6 +5,13 @@ This section of the narrative will continue to focus on the JobProcessor object 
 
 The System needs to be altered to handle a new type of Job Request - small projects.  Fantastic Facilities and the School District have agreed to a set of standard rates for different types of tasks that need to be performed on these small projects.  It is assumed most of the requests will be familiar to the FF staff - added a small closet, building small structures, minor landscaping improvements, and similar projects.
 
+Initial Story
+>As a Building Administrator
+
+>I want to request a small project to be completed
+
+>So that I can make minor improvements to the Facilities
+
 
 > First Implementation should tie the UI presentation to a single Job Request Command and the underlying Job Processor.  Demonstrate how this complicates the UI further and further with each change.  Start with same UI, then diverge as requirements/needs diverge.
 
