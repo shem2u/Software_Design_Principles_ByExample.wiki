@@ -13,6 +13,38 @@ Initial Story
 >So that I can make minor improvements to the Facilities
 
 
+Initial Scenarios:
+
+>Given a well known small project type to be completed
+
+>And an Administrator with rights to make the request
+
+>When the Administrator loads the Job Request page
+
+>And selects "Small Project" as a Job Type
+
+>Then the list of known small project types should be available
+
+>And the known type should be available 
+
+
+>Given an Administrator with rights to make requests
+
+>And an unknown small project type
+
+>When the Administrator load the Job Request page
+
+>And selects "Small Project" as a Job Type
+
+>Then the list of known small project types should be available
+
+>And the unknown type should be available
+
+>And a "Request new Project Type" email link should be visible
+
+
+
+
 > First Implementation should tie the UI presentation to a single Job Request Command and the underlying Job Processor.  Demonstrate how this complicates the UI further and further with each change.  Start with same UI, then diverge as requirements/needs diverge.
 
 ***
