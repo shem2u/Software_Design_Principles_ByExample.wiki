@@ -15,6 +15,7 @@ Initial Story
 
 Initial Scenarios:
 
+Success
 >Given a well known small project type to be completed
 
 >And an Administrator with rights to make the request
@@ -27,7 +28,7 @@ Initial Scenarios:
 
 >And the known type should be available 
 
-
+Failure
 >Given an Administrator with rights to make requests
 
 >And an unknown small project type
