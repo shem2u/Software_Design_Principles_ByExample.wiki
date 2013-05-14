@@ -56,6 +56,9 @@ The team reviewed these requirements and produced a few refinements:
 
 >And the typical duration for the selected project type should be shown
 
+Next the team created some mockups (using [Balsamiq](http://www.balsamiq.com/)) of the the UI to confirm their design:
+
+
 
 > First Implementation should tie the UI presentation to a single Job Request Command and the underlying Job Processor.  Demonstrate how this complicates the UI further and further with each change.  Start with same UI, then diverge as requirements/needs diverge.
 
